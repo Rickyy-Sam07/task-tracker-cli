@@ -1,0 +1,5 @@
+/task-tracker-cli
+/task-tracker-cli.exe
+/tasks.json
+/tasks.json.lock
+/.tasks-*.json
